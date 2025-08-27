@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.header{
+    height: 85vh;
+    background-color: #F3D7B7;
+}
+
+.nav__bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.list{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.list__link{
+    color: #333333;
+    text-transform: uppercase;
+}
+
+.header__info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.header__right{
+    position: relative;
+}
+
+.header__right img:nth-child(1){
+    width: 500px;
+    transform: translate(100px, 100px);
+}
+
+
+.header__right img:nth-child(2){
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    width: 160px;
+    animation: ring 4s linear infinite;
+}
+
+@keyframes ring {
+    from{
+        transform: rotate(0deg);
+    } to{
+        transform: rotate(360deg);
+    }
+}
+
+.header__left{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 480px;
+}
+
+.title{
+    font-size: 64px;
+}
+.text{
+    line-height: 24px;
+}
+
+.header__btn{
+    width: 200px;
+    height: 50px;
+    border-radius: 100px;
+    background-color: #0A775F;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+
+.main{
+    padding: 100px 0 0;
+    background-color: #F8F8F2;
+}
+
+.collect__title{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 80px;
+    text-transform: uppercase;
+}
+
+
+.product__item{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 50px;
+}
+
+.product__item:nth-child(even){
+    flex-direction: row-reverse;
+}
+
+.product__item img{
+    width: 400px;
+    object-fit: cover;
+}
+
+.item__info{
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.item__info h3{
+    font-size: 36px;
+    text-transform: uppercase;
+}
+
+.item__info p{
+    font-size: 22px;
+    line-height: 34px;
+    color: #555555;
+}
+
+.footer{
+    padding: 30px 0;
+    background-color: #F3D7B7;
+}
+
+.footer__info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.messangers{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.messanger__link{
+    font-size: 24px;
+    color: black;
+}
+
+.commit, .commit2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.commit__info{
+    width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.commit__title{
+    font-size: 46px;
+    color: black;
+}
+
+.commit__text{
+    font-size: 18px;
+    line-height: 30px;
+    color: #333333;
+}
+
+
+
+.uncompromis{
+    margin-top: 150px;
+    background-color: #C99B67;
+}
+
+.commit2 h2{
+    color: white;
+}
+
+.commit2 p{
+    color: white;
+}
+
+.commit2 img{
+    transform: translateY(-50px);
+}
